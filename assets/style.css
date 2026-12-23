@@ -19,4 +19,7 @@ button.ghost{background:#ece8ff;color:#5b2ee5}.result{font-size:1.15rem;backgrou
 .mono{font-family:ui-monospace,monospace;word-break:break-all}.timer{font-size:4rem;font-weight:900;text-align:center;margin:.2em}
 footer{text-align:center;padding:36px 5vw;background:#fff;border-top:1px solid #e6e8f2}.muted{color:#777;font-size:.9rem}
 .share{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.share a{background:#16182d;color:#fff;padding:9px 16px;border-radius:999px;font-weight:700}
+.shop-card{display:flex;flex-direction:column}.shop-card p{flex:1}.price{display:inline-block;background:#e9f9ee;color:#137333;font-weight:900;border-radius:999px;padding:3px 12px;margin:6px 0}
+.cta{display:inline-block;background:#5b2ee5;color:#fff!important;padding:11px 20px;border-radius:999px;font-weight:800;text-align:center}.cta:hover{background:#4a22c4;text-decoration:none}
+.shop-note{color:#555;max-width:760px}.shop-all{text-align:center;margin:8px 0 26px}
 @media(max-width:640px){nav a{margin-left:10px;font-size:.9rem}}
