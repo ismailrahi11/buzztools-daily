@@ -1,0 +1,22 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#16182d;background:#f6f7fb;line-height:1.65}
+a{color:#5b2ee5;text-decoration:none}a:hover{text-decoration:underline}
+.top{position:sticky;top:0;background:#fff;border-bottom:1px solid #e6e8f2;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;z-index:5}
+.logo{font-weight:900;font-size:1.35rem;color:#16182d}.logo span{color:#5b2ee5}
+nav a{margin-left:18px;color:#333;font-weight:600}
+main{max-width:1080px;margin:auto;padding:28px 5vw 60px}
+.hero{text-align:center;padding:48px 16px 30px}.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:.2em 0}
+.hero p{color:#555;max-width:640px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:24px 0}
+.card{background:#fff;border:1px solid #e6e8f2;border-radius:16px;padding:22px;box-shadow:0 4px 18px rgba(20,20,60,.05)}
+.card .emoji{font-size:2rem}.card h3{margin:.4em 0}.tag{font-size:.75rem;font-weight:800;letter-spacing:.08em;color:#5b2ee5;text-transform:uppercase}
+.ad{border:2px dashed #b9a8f5;background:#f1edff;border-radius:12px;text-align:center;padding:18px;margin:26px auto;max-width:760px;color:#4a3a8a}
+.ad span{display:block;font-size:.7rem;letter-spacing:.2em}.ad small{display:block;color:#7766bb}
+article,.tool,.plain{background:#fff;border:1px solid #e6e8f2;border-radius:18px;padding:clamp(22px,4vw,44px)}
+article h1,.tool h1{line-height:1.15}label{display:block;margin:14px 0;font-weight:600}
+input,textarea{width:100%;padding:12px;border:1px solid #ccd;border-radius:10px;margin-top:6px;font:inherit}
+button{background:#5b2ee5;color:#fff;border:0;padding:13px 24px;border-radius:999px;font-weight:800;cursor:pointer}
+button.ghost{background:#ece8ff;color:#5b2ee5}.result{font-size:1.15rem;background:#f6f7fb;padding:16px;border-radius:12px;min-height:1.4em}
+.mono{font-family:ui-monospace,monospace;word-break:break-all}.timer{font-size:4rem;font-weight:900;text-align:center;margin:.2em}
+footer{text-align:center;padding:36px 5vw;background:#fff;border-top:1px solid #e6e8f2}.muted{color:#777;font-size:.9rem}
+.share{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.share a{background:#16182d;color:#fff;padding:9px 16px;border-radius:999px;font-weight:700}
+@media(max-width:640px){nav a{margin-left:10px;font-size:.9rem}}
